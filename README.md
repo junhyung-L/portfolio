@@ -4,7 +4,7 @@
 
 I build prediction models and decision simulations from customer, policy, and spatial data. Each repository states the data, the evaluation setting, and what a result does and does not show.
 
-Currently an intern in the BigData&AI Cell at Hana Institute of Technology (Jul 2026–), working on a reimplementation specification for an equity-rating model with AI-assisted reimplementation checks, a credit-card scorecard model, and fraud-detection (FDS) analysis on blockchain data. Undergraduate researcher at DIVE Lab, Incheon National University (Feb 2025–Feb 2026), where I wrote the first-author CRM paper below; a follow-up causal-inference study on marketing fatigue is in progress.
+Former intern in the BigData&AI Cell at Hana Institute of Technology (Jul–Dec 2026), where I worked on a reimplementation specification for an equity-rating model with AI-assisted reimplementation checks, credit scorecard models on public loan data, and fraud-detection (FDS) analysis on blockchain data. Undergraduate researcher at DIVE Lab, Incheon National University (Feb 2025–Feb 2026), where I wrote the first-author CRM paper below; a follow-up causal-inference study on marketing fatigue is in progress.
 
 ## Selected work
 
