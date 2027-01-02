@@ -12,7 +12,7 @@
 
 ### 동태적 마케팅 지식 기반 구매 전환 예측
 
-제1저자 논문, 『마케팅연구』(한국마케팅학회) 2026년 11월 게재 예정. 같은 데이터와 변수를 다룬 국제학술대회 논문 「Context-Aware Conversion Intelligence: A Data-Centric and Resource-Efficient Framework for Ultra-Sparse Multichannel E-Commerce Interactions」(김경원, 이준형)이 Ubi-Media 2027(제15회 International Conference on Ubi-Media Computing, 2027년 1월 일본 오키나와) 발표 논문으로 채택되었습니다. [crm-conversion-prediction](https://github.com/junhyung-L/crm-conversion-prediction)
+제1저자 논문, 『마케팅연구』(한국마케팅학회) 제41권 제4호(2026년 11월) 게재. 같은 데이터와 변수를 다룬 국제학술대회 논문 「Context-Aware Conversion Intelligence: A Data-Centric and Resource-Efficient Framework for Ultra-Sparse Multichannel E-Commerce Interactions」(김경원, 이준형)이 Ubi-Media 2027(제15회 International Conference on Ubi-Media Computing, 2027년 1월 일본 오키나와) 발표 논문으로 채택되었습니다. [crm-conversion-prediction](https://github.com/junhyung-L/crm-conversion-prediction)
 
 전환율 0.1234%인 REES46 CRM 메시지 1억 7,200만 건에서 마케팅 이론을 4대 동태적 피처군(구매 주기, 시계열적 반응, 피로도, 채널 효과성)으로 만들고 9종 모형을 비교했습니다. 이 피처를 더한 XGBoost가 원분포 holdout에서 F1(0.3806)과 PR-AUC(0.3620)가 가장 높았습니다. 상위 0.78% 메시지만 발송하면 전환의 95.83%를 정밀도 15.26%(lift 123.7배)로 포착합니다.
 
